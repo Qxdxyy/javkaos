@@ -1,0 +1,10 @@
+# Images
+*.jpg
+*.png
+
+# OCR results
+ocr_results/
+
+# Python cache
+__pycache__/
+*.pyc
